@@ -1,0 +1,89 @@
+* {
+    font: "Ubuntu Medium 11";
+
+    bg-primary: #1e1e1e;
+    bg-secondary: #242424;
+    bg-selected: @bg-secondary;
+
+    fg-primary: #E8E9F0;
+    fg-secondary: #E8E9F0;
+
+    background-color: @bg-primary;
+    text-color: @fg-primary;
+    margin: 0px;
+    padding: 0px;
+    spacing: 0px;
+}
+
+window {
+    border-radius: 10px;
+    width: 40%;
+}
+
+mainbox {
+    spacing: 3px;
+    fixed-height: true;
+    lines: 5;
+}
+
+inputbar {
+    background-color: @bg-secondary;
+    spacing: 10px;
+    padding: 13px 15px;
+}
+
+message {
+    background-color: @bg-secondary;
+}
+
+case-indicator {
+    background-color: @bg-secondary;
+}
+
+prompt {
+    background-color: @bg-secondary;
+}
+
+entry {
+    text-color: @fg-secondary;
+    background-color: @bg-secondary;
+}
+
+textbox {
+    background-color: @bg-secondary;
+}
+
+textbox-prompt-colon {
+    background-color: @bg-secondary;
+}
+
+listview {
+    lines: 10;
+    padding: 5px 8px;
+}
+
+element {
+    spacing: 15px;
+    padding: 15px 20px;
+    border-radius: 10px;
+}
+
+element-text {
+    
+}
+
+element-icon {
+}
+
+element.selected {
+    background-color: @bg-selected;
+}
+
+element-text selected {
+    background-color: @bg-selected;
+    text-color: @fg-secondary;
+}
+
+element-icon selected {
+    background-color: @bg-selected;
+}
